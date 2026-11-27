@@ -1,0 +1,14 @@
+{
+  "name": "rota",
+  "version": "1.0.0",
+  "description": "Öğrenciler için kariyer ve başvuru takip uygulaması: yarışmalar, burslar, yurt dışı programlar ve hedefler tek ekranda.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Muhammet Emin Genç",
+  "license": "MIT"
+}

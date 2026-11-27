@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "nodes": {
+    "ornek-danisman": {
+      "title": "Örnek: Proje için danışman bul",
+      "lane": "yay", "date": "", "offsetDays": 14, "dateStatus": "hedef", "status": "plan", "priority": 1,
+      "core": "anahtar", "coreOrder": 1, "proof": "Yayın ve referans mektubunun kapısı",
+      "summary": "Bölümünde konuna yakın çalışan bir öğretim üyesiyle projeni paylaş.",
+      "why": "Makale, araştırma desteği ve referans mektubu genelde bir danışmana bağlıdır.",
+      "requirements": "Kısa bir proje özeti ve 10 dakikalık demo.",
+      "english": "", "cost": "", "link": "", "odds": "",
+      "steps": [
+        { "t": "Konuna yakın 2-3 öğretim üyesini belirle", "done": false },
+        { "t": "1 sayfalık proje özeti hazırla", "done": false },
+        { "t": "Görüşme iste", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır; kendi hedeflerinle değiştirebilir veya silebilirsin."
+    },
+    "ornek-dil": {
+      "title": "Örnek: Dil sınavı (hedef skor)",
+      "lane": "ing", "date": "", "offsetDays": 150, "dateStatus": "hedef", "status": "plan", "priority": 1,
+      "core": "sonuc", "coreOrder": 2, "proof": "Skor belgesi",
+      "summary": "Burs ve yüksek lisans başvuruları için belgeli dil skoru.",
+      "why": "Çoğu uluslararası başvuruda ilk şartlardan biri.",
+      "requirements": "Sınav kaydı ve deneme sınavları.",
+      "english": "", "cost": "Sınav ücreti", "link": "", "odds": "",
+      "steps": [
+        { "t": "Seviye tespiti yap", "done": false },
+        { "t": "2 tam deneme sınavı çöz", "done": false },
+        { "t": "Sınava kaydol", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-makale": {
+      "title": "Örnek: İlk bildiri / makale",
+      "lane": "yay", "date": "", "offsetDays": 90, "dateStatus": "tahmini", "status": "fikir", "priority": 1,
+      "core": "sonuc", "coreOrder": 1, "proof": "Yayın linki",
+      "summary": "Projeni bir öğrenci konferansına ya da açık arşive (ör. arXiv) gönder.",
+      "why": "Yayın, akademik ve kurumsal başvurularda güçlü bir kanıttır.",
+      "requirements": "Danışman desteği; konferansın şablonu ve son tarihi.",
+      "english": "", "cost": "", "link": "", "odds": "yuksek",
+      "steps": [
+        { "t": "Hedef konferansı ve son tarihini bul", "done": false },
+        { "t": "Taslağı yaz", "done": false },
+        { "t": "Danışmana okut ve gönder", "done": false }
+      ],
+      "deps": ["ornek-danisman"], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-yarisma": {
+      "title": "Örnek: Az rakipli bir yarışma",
+      "lane": "yar", "date": "", "offsetDays": 45, "dateStatus": "tahmini", "status": "fikir", "priority": 2,
+      "core": "", "proof": "Derece belgesi",
+      "summary": "Konferans çalıştaylarının yarışmaları gibi az bilinen, katılımcısı az yarışmalar.",
+      "why": "Az rakip, derece şansını artırır.",
+      "requirements": "Yarışma kuralları.",
+      "english": "", "cost": "Ücretsiz", "link": "", "odds": "yuksek",
+      "steps": [{ "t": "Kuralları oku", "done": false }],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-yazokulu": {
+      "title": "Örnek: Yaz okulu başvurusu",
+      "lane": "yaz", "date": "", "offsetDays": 120, "dateStatus": "bilinmiyor", "status": "fikir", "priority": 2,
+      "core": "", "proof": "",
+      "summary": "Alanında bir haftalık uluslararası yaz okulu.",
+      "why": "Alanın önde gelen isimleriyle tanışma fırsatı.",
+      "requirements": "CV, motivasyon yazısı.",
+      "english": "", "cost": "Seyahat bursu olup olmadığına bak", "link": "", "odds": "orta",
+      "steps": [], "deps": ["ornek-dil"], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-burs": {
+      "title": "Örnek: Yüksek lisans bursu",
+      "lane": "yl", "date": "", "offsetDays": 300, "dateStatus": "tahmini", "status": "fikir", "priority": 2,
+      "core": "", "proof": "",
+      "summary": "Tam burslu bir yüksek lisans programı.",
+      "why": "Maddi engeli kaldırır.",
+      "requirements": "Diploma, dil skoru, referanslar.",
+      "english": "", "cost": "Tam burs", "link": "", "odds": "dusuk",
+      "steps": [], "deps": ["ornek-dil", "ornek-makale"], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-gelir": {
+      "title": "Örnek: Serbest çalışma paketleri",
+      "lane": "gel", "date": "", "offsetDays": 30, "dateStatus": "hedef", "status": "plan", "priority": 3,
+      "core": "", "proof": "",
+      "summary": "Yaptığın işi sabit fiyatlı küçük paketlere dönüştür.",
+      "why": "Düzenli küçük gelir.",
+      "requirements": "Portföy.",
+      "english": "", "cost": "Gelir", "link": "", "odds": "",
+      "steps": [], "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-temel": {
+      "title": "Örnek: Her gün 1 saat temel çalışma",
+      "lane": "tem", "date": "", "offsetDays": 21, "dateStatus": "hedef", "status": "hazirlik", "priority": 1,
+      "core": "anahtar", "coreOrder": 2, "proof": "Düzenli çalışma alışkanlığı",
+      "summary": "Kısa ama her gün yapılan çalışma.",
+      "why": "Diğer hedeflerin temeli.",
+      "requirements": "Günde 1 saat.",
+      "english": "", "cost": "Ücretsiz", "link": "", "odds": "",
+      "steps": [
+        { "t": "Her gün sonunda 'bugün ne öğrendim' diye 3 cümle yaz", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    }
+  }
+}

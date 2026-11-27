@@ -1,0 +1,8 @@
+# Kişisel veriler bilgisayarda kalır
+data/rota.json
+data/*.tmp
+data/*.bak
+
+node_modules/
+.DS_Store
+Thumbs.db
