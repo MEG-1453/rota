@@ -1,17 +1,23 @@
 {
-  "title": "ROTA",
-  "subtitle": "Ne zaman ne yapacağın tek yerde. Bir işe tıkla: ne olduğu, neden önemli olduğu ve adımları açılır.",
+  "title": "Rota",
+  "subtitle": "Kariyer ve başvuru takibi",
   "start": "",
   "end": "",
+  "goal": { "date": "", "label": "Ana hedef", "node": "hedefler" },
+  "identity": { "title": "", "tagline": "" },
+  "program": "",
+  "milestones": [],
   "lanes": [
-    { "id": "tem", "name": "Temel", "hint": "Temel beceriler", "color": "#c4501a" },
-    { "id": "ing", "name": "İngilizce", "hint": "Dil hedefleri", "color": "#1f6fb2" },
-    { "id": "yar", "name": "Yarışmalar", "hint": "Yurt içi & dışı", "color": "#b0247a" },
-    { "id": "yay", "name": "Araştırma", "hint": "Makale & açık kaynak", "color": "#94600f" },
-    { "id": "etk", "name": "Etkinlik & Ağ", "hint": "Konferans, zirve", "color": "#2a7f9e" },
-    { "id": "yaz", "name": "Yurt Dışı Kısa", "hint": "Yaz okulu, staj, değişim", "color": "#0f8a7e" },
-    { "id": "yl", "name": "Yüksek Lisans", "hint": "Burslar & programlar", "color": "#5b3fb0" },
-    { "id": "gel", "name": "Gelir", "hint": "Küçük ama düzenli", "color": "#a87a00" },
-    { "id": "kar", "name": "Kariyer", "hint": "İş, not ortalaması, mezuniyet", "color": "#3d7a2a" }
+    { "id": "tem", "name": "Temel", "hint": "Temel beceriler" },
+    { "id": "gom", "name": "Projeler", "hint": "Kendi teknik projelerin" },
+    { "id": "sib", "name": "Sertifikalar", "hint": "Kurs, sertifika, sınav" },
+    { "id": "ing", "name": "İngilizce", "hint": "Dil hedefleri" },
+    { "id": "yar", "name": "Yarışmalar", "hint": "Yurt içi ve dışı" },
+    { "id": "yay", "name": "Araştırma", "hint": "Makale ve açık kaynak" },
+    { "id": "etk", "name": "Etkinlik & Ağ", "hint": "Konferans, zirve, tanışma" },
+    { "id": "yaz", "name": "Yurt Dışı Kısa", "hint": "Yaz okulu, staj, değişim" },
+    { "id": "yl", "name": "Yüksek Lisans", "hint": "Burslar ve programlar" },
+    { "id": "gel", "name": "Gelir", "hint": "Küçük ama düzenli" },
+    { "id": "kar", "name": "Kariyer", "hint": "İş, staj, not ortalaması" }
   ]
 }

@@ -1,10 +1,69 @@
 {
-  "version": 1,
+  "version": 2,
   "nodes": {
+    "hedefler": {
+      "title": "Örnek: Dönem sonu hedeflerim",
+      "lane": "kar", "date": "", "offsetDays": 180, "dateStatus": "hedef", "status": "plan", "priority": 1,
+      "core": "", "proof": "",
+      "summary": "Profil sayfasındaki hedef listesi bu işin adımlarından gelir. ayarlar.json içindeki goal.node alanı bu işin kimliğini (hedefler) gösterir.",
+      "why": "Uzun vadeli hedefleri tek yerde görmek.",
+      "requirements": "", "english": "", "cost": "", "link": "", "odds": "",
+      "steps": [
+        { "t": "Bir projeyi baştan sona bitir ve GitHub'a koy", "done": false },
+        { "t": "Bir sertifika al", "done": false },
+        { "t": "Bir staj başvurusu gönder", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-firsat-tarama": {
+      "title": "Örnek: Her pazartesi 20 dakika fırsat taraması",
+      "lane": "kar", "date": "", "offsetDays": 3, "dateStatus": "hedef", "status": "hazirlik", "priority": 2,
+      "repeat": "haftalik",
+      "core": "", "proof": "",
+      "summary": "Haftalık tekrar eden bir alışkanlık. Tarihi geçince kendiliğinden bir hafta ileri gider ve adımları sıfırlanır.",
+      "why": "Son tarihleri kaçırmamak için düzenli bakmak.",
+      "requirements": "", "english": "", "cost": "Ücretsiz", "link": "", "odds": "",
+      "steps": [
+        { "t": "10 dk: staj ve iş ilanı sitelerine bak", "done": false },
+        { "t": "10 dk: bulduklarını Rota'ya yeni iş olarak ekle", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
+    "ornek-proje": {
+      "title": "Örnek: Kendi küçük projeni bitir",
+      "lane": "gom", "date": "", "offsetDays": 60, "dateStatus": "hedef", "status": "hazirlik", "priority": 1,
+      "core": "anahtar", "coreOrder": 1, "proof": "GitHub deposu ve demo videosu",
+      "summary": "Baştan sona kendin yazdığın, çalışan küçük bir proje.",
+      "why": "CV'de en güçlü kanıt, çalışan ve anlatabildiğin bir projedir.",
+      "requirements": "Haftada birkaç saat.",
+      "english": "", "cost": "", "link": "", "odds": "",
+      "steps": [
+        { "t": "Projenin tek cümlelik amacını yaz", "done": false },
+        { "t": "İlk çalışan sürümü yap ve GitHub'a koy", "done": false },
+        { "t": "README ve kısa demo videosu ekle", "done": false, "mOffset": 1 },
+        { "t": "Projeyi birine 5 dakikada anlat", "done": false, "mOffset": 2 }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır. Son iki adım ileriki aylara atanmış: o ay gelene kadar Bugün sayfasında görünmezler, Yaklaşan sayfasında kendi aylarında listelenirler."
+    },
+    "ornek-sertifika": {
+      "title": "Örnek: Ücretsiz bir çevrim içi ders ve sertifikası",
+      "lane": "sib", "date": "", "offsetDays": 75, "dateStatus": "hedef", "status": "plan", "priority": 2,
+      "core": "sonuc", "coreOrder": 3, "proof": "Doğrulanabilir sertifika bağlantısı",
+      "summary": "Doğrulanabilir sertifikası olan ücretsiz bir ders.",
+      "why": "Öğrendiğini belgeler ve CV'ye eklenir.",
+      "requirements": "Ödevlerin tamamı.",
+      "english": "", "cost": "Ücretsiz", "link": "", "odds": "yuksek",
+      "steps": [
+        { "t": "Dersi seç ve kaydol", "done": false },
+        { "t": "İlk iki haftayı bitir", "done": false },
+        { "t": "Bitirme projesini teslim et", "done": false }
+      ],
+      "deps": [], "notes": "Bu bir örnek kayıttır."
+    },
     "ornek-danisman": {
       "title": "Örnek: Proje için danışman bul",
       "lane": "yay", "date": "", "offsetDays": 14, "dateStatus": "hedef", "status": "plan", "priority": 1,
-      "core": "anahtar", "coreOrder": 1, "proof": "Yayın ve referans mektubunun kapısı",
+      "core": "anahtar", "coreOrder": 2, "proof": "Yayın ve referans mektubunun kapısı",
       "summary": "Bölümünde konuna yakın çalışan bir öğretim üyesiyle projeni paylaş.",
       "why": "Makale, araştırma desteği ve referans mektubu genelde bir danışmana bağlıdır.",
       "requirements": "Kısa bir proje özeti ve 10 dakikalık demo.",
@@ -26,8 +85,8 @@
       "english": "", "cost": "Sınav ücreti", "link": "", "odds": "",
       "steps": [
         { "t": "Seviye tespiti yap", "done": false },
-        { "t": "2 tam deneme sınavı çöz", "done": false },
-        { "t": "Sınava kaydol", "done": false }
+        { "t": "2 tam deneme sınavı çöz", "done": false, "mOffset": 2 },
+        { "t": "Sınava kaydol", "done": false, "mOffset": 3 }
       ],
       "deps": [], "notes": "Bu bir örnek kayıttır."
     },
@@ -50,6 +109,7 @@
       "title": "Örnek: Az rakipli bir yarışma",
       "lane": "yar", "date": "", "offsetDays": 45, "dateStatus": "tahmini", "status": "fikir", "priority": 2,
       "core": "", "proof": "Derece belgesi",
+      "oddsNote": "Az bilinen yarışmalarda katılımcı sayısı düşük olur; kuralları okuyup gerçekten teslim eden ekip sayısı daha da azdır.",
       "summary": "Konferans çalıştaylarının yarışmaları gibi az bilinen, katılımcısı az yarışmalar.",
       "why": "Az rakip, derece şansını artırır.",
       "requirements": "Yarışma kuralları.",
@@ -90,7 +150,7 @@
     "ornek-temel": {
       "title": "Örnek: Her gün 1 saat temel çalışma",
       "lane": "tem", "date": "", "offsetDays": 21, "dateStatus": "hedef", "status": "hazirlik", "priority": 1,
-      "core": "anahtar", "coreOrder": 2, "proof": "Düzenli çalışma alışkanlığı",
+      "core": "anahtar", "coreOrder": 3, "proof": "Düzenli çalışma alışkanlığı",
       "summary": "Kısa ama her gün yapılan çalışma.",
       "why": "Diğer hedeflerin temeli.",
       "requirements": "Günde 1 saat.",
